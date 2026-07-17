@@ -1,0 +1,32 @@
+{
+  "name": "Costos Tejidos",
+  "short_name": "Costos",
+  "description": "Calculadora de precios para prendas tejidas a mano.",
+  "start_url": "/costos-tejidos/",
+  "scope": "/costos-tejidos/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#14100E",
+  "theme_color": "#14100E",
+  "lang": "es-AR",
+  "icons": [
+    {
+      "src": "/costos-tejidos/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/costos-tejidos/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/costos-tejidos/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

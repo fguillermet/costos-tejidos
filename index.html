@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<!--
+  Plantilla HTML de la versión web: Expo la usa en lugar de la suya por estar en
+  public/, y rellena el idioma y el título desde app.json.
+
+  Ojo: ese reemplazo se hace con String.replace, que solo pisa la PRIMERA
+  aparición. No nombrar acá arriba los marcadores de abajo, o este comentario se
+  los come y quedan sin reemplazar.
+
+  (+html.tsx no sirve para esto: solo aplica al render estático, no a output: single.)
+-->
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
+    <!-- user-scalable=no evita el zoom al tocar un input; viewport-fit=cover
+         usa la pantalla completa cuando está instalada. -->
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, shrink-to-fit=no, viewport-fit=cover"
+    />
+    <title>Costos Tejidos</title>
+
+    <!-- Las rutas llevan /costos-tejidos porque GitHub Pages sirve el sitio en un
+         subdirectorio. experiments.baseUrl en app.json solo reescribe los assets
+         de Expo, no estas de acá. Si cambia el hosting, cambian estas cuatro. -->
+    <link rel="manifest" href="/costos-tejidos/manifest.json" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Costos" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <link rel="apple-touch-icon" href="/costos-tejidos/icon-192.png" />
+
+    <!-- The `react-native-web` recommended style reset: https://necolas.github.io/react-native-web/docs/setup/#root-element -->
+    <style id="expo-reset">
+      /* These styles make the body full-height */
+      html,
+      body {
+        height: 100%;
+      }
+      /* These styles disable body scrolling if you are using <ScrollView> */
+      body {
+        overflow: hidden;
+      }
+      /* These styles make the root element full-height */
+      #root {
+        display: flex;
+        height: 100%;
+        flex: 1;
+      }
+      body {
+        background-color: #FBF8F4;
+        overscroll-behavior-y: none;
+      }
+      @media (prefers-color-scheme: dark) {
+        body {
+          background-color: #14100E;
+        }
+      }
+    </style>
+
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', function () {
+          navigator.serviceWorker.register('/costos-tejidos/sw.js').catch(function (e) {
+            console.warn('No se pudo registrar el service worker:', e);
+          });
+        });
+      }
+    </script>
+  <meta name="theme-color" content="#14100E">
+<meta name="description" content="Calculadora de precios para prendas tejidas a mano.">
+<link rel="icon" href="/costos-tejidos/favicon.ico"/><link rel="preload" href="/costos-tejidos/_expo/static/css/global-87fd0564cfa78f37afcb8d7603e15d75.css" as="style">
+<link rel="stylesheet" href="/costos-tejidos/_expo/static/css/global-87fd0564cfa78f37afcb8d7603e15d75.css"></head>
+
+  <body>
+    <noscript>Necesitás habilitar JavaScript para usar esta app.</noscript>
+    <!-- The root element for your Expo app. -->
+    <div id="root"></div>
+  <script src="/costos-tejidos/_expo/static/js/web/entry-7696d57fc7e714809eb54f1b2e0e1470.js" defer></script>
+</body>
+</html>
